@@ -1,0 +1,65 @@
+[
+  {
+    "title": "Quantum Computing",
+    "url": "https://en.wikipedia.org/wiki/Quantum_computing",
+    "page_id": 25453,
+    "summary": "Quantum computing is a type of computation that harnesses quantum mechanical phenomena such as superposition and entanglement. A quantum computer uses quantum bits, or qubits, which can exist in multiple states simultaneously, unlike classical bits that are either 0 or 1. This enables quantum computers to process vast amounts of data in parallel...",
+    "content": "Quantum computing is a type of computation that harnesses quantum mechanical phenomena such as superposition and entanglement. A quantum computer uses quantum bits, or qubits, which can exist in multiple states simultaneously, unlike classical bits that are either 0 or 1.\n\nThe field of quantum computing began in the 1980s when physicist Richard Feynman suggested that a quantum system could be used to simulate other quantum systems more efficiently than classical computers. In 1985, David Deutsch proposed the first universal quantum computer.\n\nQuantum computers operate on principles fundamentally different from classical computers. While classical computers use bits that represent either 0 or 1, quantum computers use qubits that can represent 0, 1, or a superposition of both states simultaneously. This property allows quantum computers to perform certain calculations exponentially faster than classical computers.\n\nKey concepts in quantum computing include:\n\nSuperposition: A qubit can exist in a combination of 0 and 1 states until measured.\n\nEntanglement: Qubits can be correlated in ways that have no classical equivalent, allowing for complex quantum operations.\n\nQuantum gates: Operations that manipulate qubits, similar to logic gates in classical computing.\n\nQuantum algorithms: Procedures that exploit quantum properties to solve problems, such as Shor's algorithm for factoring and Grover's algorithm for search.\n\nCurrent quantum computers are still in early development, with challenges including qubit coherence, error correction, and scaling. Companies like IBM, Google, and various startups are racing to build practical quantum computers.",
+    "sections": [
+      {
+        "heading": "History",
+        "level": 1,
+        "content": "The field of quantum computing began in the 1980s when physicist Richard Feynman suggested that a quantum system could be used to simulate other quantum systems more efficiently than classical computers. In 1985, David Deutsch proposed the first universal quantum computer."
+      },
+      {
+        "heading": "Basic principles",
+        "level": 1,
+        "content": "Quantum computers operate on principles fundamentally different from classical computers. While classical computers use bits that represent either 0 or 1, quantum computers use qubits that can represent 0, 1, or a superposition of both states simultaneously."
+      },
+      {
+        "heading": "Key concepts",
+        "level": 1,
+        "content": "Superposition: A qubit can exist in a combination of 0 and 1 states until measured.\nEntanglement: Qubits can be correlated in ways that have no classical equivalent, allowing for complex quantum operations.\nQuantum gates: Operations that manipulate qubits, similar to logic gates in classical computing.\nQuantum algorithms: Procedures that exploit quantum properties to solve problems, such as Shor's algorithm for factoring and Grover's algorithm for search."
+      },
+      {
+        "heading": "Development",
+        "level": 1,
+        "content": "Current quantum computers are still in early development, with challenges including qubit coherence, error correction, and scaling. Companies like IBM, Google, and various startups are racing to build practical quantum computers."
+      }
+    ],
+    "categories": ["Quantum computing", "Computer science", "Emerging technologies"],
+    "last_modified": "2024-01-15T10:30:00Z",
+    "scraped_at": "2024-01-20T15:45:00Z",
+    "word_count": 312,
+    "char_count": 2145
+  },
+  {
+    "title": "Machu Picchu",
+    "url": "https://en.wikipedia.org/wiki/Machu_Picchu",
+    "page_id": 18745,
+    "summary": "Machu Picchu is a 15th-century Inca citadel located in the Eastern Cordillera of southern Peru on a 2,430-meter mountain ridge. Often referred to as the 'Lost City of the Incas', it is the most familiar icon of Inca civilization. The Incas built the estate around 1450 but abandoned it a century later at the time of the Spanish conquest...",
+    "content": "Machu Picchu is a 15th-century Inca citadel located in the Eastern Cordillera of southern Peru on a 2,430-meter mountain ridge. Often referred to as the 'Lost City of the Incas', it is the most familiar icon of Inca civilization.\n\nThe Incas built the estate around 1450 but abandoned it a century later at the time of the Spanish conquest. Although known locally, it was not known to the Spanish during the colonial period and remained unknown to the outside world until American historian Hiram Bingham brought it to international attention in 1911.\n\nMachu Picchu was built in the classical Inca style, with polished dry-stone walls. Its three primary structures are the Intihuatana, the Temple of the Sun, and the Room of the Three Windows. Most of the outlying buildings have been reconstructed in order to give tourists a better idea of how they originally appeared.\n\nIn 1983, Machu Picchu was designated a UNESCO World Heritage Site and was voted one of the New Seven Wonders of the World in a worldwide Internet poll. The site receives over 1.5 million visitors annually, making it Peru's most visited tourist attraction.\n\nThe site extends over an area of approximately 32,500 hectares. The central buildings are prime examples of Inca masonry, constructed without the use of mortar. The stones were cut and fitted together so precisely that a blade cannot be inserted between them.\n\nArchaeologists believe Machu Picchu served as a royal estate for Inca emperors and nobles. Others have theorized that it was a religious site, pointing to its alignment with astronomical events.",
+    "sections": [
+      {
+        "heading": "Geography",
+        "level": 1,
+        "content": "The site extends over an area of approximately 32,500 hectares. The central buildings are prime examples of Inca masonry, constructed without the use of mortar. The stones were cut and fitted together so precisely that a blade cannot be inserted between them."
+      },
+      {
+        "heading": "History",
+        "level": 1,
+        "content": "The Incas built the estate around 1450 but abandoned it a century later at the time of the Spanish conquest. Although known locally, it was not known to the Spanish during the colonial period and remained unknown to the outside world until American historian Hiram Bingham brought it to international attention in 1911."
+      },
+      {
+        "heading": "Tourism",
+        "level": 1,
+        "content": "In 1983, Machu Picchu was designated a UNESCO World Heritage Site and was voted one of the New Seven Wonders of the World in a worldwide Internet poll. The site receives over 1.5 million visitors annually, making it Peru's most visited tourist attraction."
+      }
+    ],
+    "categories": ["Archaeological sites in Peru", "Inca", "World Heritage Sites"],
+    "last_modified": "2024-01-18T14:22:00Z",
+    "scraped_at": "2024-01-20T15:45:05Z",
+    "word_count": 285,
+    "char_count": 1890
+  }
+]
